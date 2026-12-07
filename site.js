@@ -5,7 +5,7 @@
    para usar a página dentro de um iframe no site oficial do curso. Nesse modo o cabeçalho e o
    rodapé do painel são ocultados e aparece um link "Abrir em tela cheia". */
 (function () {
-  var ATUALIZADO_EM = "novembro de 2026";
+  var ATUALIZADO_EM = "dezembro de 2026";
   var SITE_OFICIAL = "https://www.ufmt.br/curso/biomedicinacua";
 
   /* Áreas do menu principal e suas páginas (a primeira página é o destino da área) */
